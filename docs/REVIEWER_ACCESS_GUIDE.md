@@ -1,8 +1,10 @@
-# Task 01 — Reviewer Access Guide (Revision 4)
+# Task 01 — Reviewer Access Guide (Final Review Build R5)
 
-**Review status:** Revision 4 is prepared for reassessment. The previous evaluation was 65% and not approved; this guide does not imply acceptance.
+**Review status:** Final Review Build R5 is prepared for reassessment after package QA corrections. The initial evaluation was 65% and not approved; this guide does not imply acceptance.
 
 ## Start here
+
+0. [Final QA review — R5](FINAL_QA_REVIEW.md)
 
 1. [Executive summary](../deliverables/executive-summary.md)
 2. [Final consolidated report](../deliverables/final-consolidated-report.md)
@@ -28,7 +30,7 @@
 | 10 | Logical Data Model / ERD | [Rendered Mermaid ER diagram](LOGICAL_DATA_MODEL.md) · [Mermaid source](../diagrams/LOGICAL_MODEL.mmd) |
 | 11 | KPI Catalogue | [42-entry KPI catalogue](../deliverables/kpi-catalogue.csv) |
 | 12 | Simulated Data Profiling | [Read Me](../analysis/public_profile/read_me.csv) · [Clean summary](../analysis/public_profile/clean_summary.csv) · [Field profile](../analysis/public_profile/field_profile.csv) · [Validation findings](../analysis/public_profile/validation_findings.csv) · [Category distributions](../analysis/public_profile/category_distributions.csv) · [Dictionary review](../analysis/public_profile/dictionary_review.csv) · [Observed metrics](../analysis/observed_metrics.csv) · [Onboarding breakdown](../analysis/onboarding_by_acquisition_source.csv) · [Messy-fixture QA counts](../analysis/messy_audit_quality_counts.csv) · [Reproduction script](../analysis/reproduce_metrics.py) · [Reproducibility guide](REPRODUCIBILITY.md) |
-| 13 | Data Quality Audit | [Detailed audit report](../deliverables/data-quality-audit.md) · [Issue register](../deliverables/data-quality-issue-register.csv) · [Quality controls](../deliverables/quality-control-framework.csv) · [Messy-fixture QA counts](../analysis/messy_audit_quality_counts.csv) |
+| 13 | Data Quality Audit | [Detailed audit report](../deliverables/data-quality-audit.md) · [Public-safe findings and scope](../analysis/public_profile/validation_findings.csv) · [Issue register](../deliverables/data-quality-issue-register.csv) · [Quality controls](../deliverables/quality-control-framework.csv) · [Messy-fixture QA counts](../analysis/messy_audit_quality_counts.csv) |
 | 14 | Dashboard Blueprint | [Seven-screen wireframe viewer](../dashboard-wireframes.html) · [39 visual specifications](../deliverables/dashboard-visual-specifications.csv) · [Design explanations](DASHBOARD_DESIGN_SPECIFICATIONS.md) |
 | 15 | Developer Analytics Handoff | [Developer handoff](../deliverables/developer-handoff.md) · [Event tracking plan](../deliverables/event-tracking-plan.csv) |
 | 16 | Data Pipeline and Operating Model | [Implementation playbook](ANALYTICS_IMPLEMENTATION_PLAYBOOK.md) · [Pipeline proposal](../deliverables/pipeline-proposal.csv) |
@@ -40,12 +42,16 @@
 
 ## Downloadable source bundle
 
-[Download Revision 4.2 public source bundle](https://github.com/stupid-boy-dot/VELOOP-Rewards-Data-Analytics/releases/download/task01-review-v2/VELOOP_Task01_Public_Source_Bundle_Revision4_2.zip)
+[Download Revision 4.2 public source bundle — 67 source files](https://github.com/stupid-boy-dot/VELOOP-Rewards-Data-Analytics/releases/download/task01-review-v2/VELOOP_Task01_Public_Source_Bundle_Revision4_2.zip)
 
-The ZIP contains the 67 public repository source files used for independent inspection: Markdown reports, CSV schedules and evidence, HTML wireframes, Mermaid model source, Python reproduction code, README and site files.
+The ZIP contains 67 public repository source files used for independent inspection: Markdown reports, CSV schedules and evidence, HTML wireframes, Mermaid model source, Python reproduction code, README and site files.
+
+## R5 formatted handover archive
+
+The final R5 handover ZIP contains 93 files, including the formatted PDF reports, editable workbooks, presentation, correction addendum and package QA evidence. It is a separate deliverable from the 67-file Revision 4.2 source bundle linked above. The formatted R5 archive is not attached to the GitHub release yet; the live site will link to its shared Drive folder once that public-view link is supplied.
 
 ## Important format and privacy note
 
-The GitHub repository publishes the analytical source materials in Markdown, CSV, HTML, Mermaid and Python formats. The six-sheet public-safe profiling workbook is provided as six CSV exports for direct inspection; The separately prepared formatted PDF reports, full Excel workbooks and PowerPoint presentation remain in the source-safe handover ZIP; those formatted binary files are **not** included in the public source bundle or attached as GitHub release assets at this time. The original row-level Task 01 workbook is intentionally excluded from public hosting because it contains identifiers. Use only the authorised assignment copy for local reproduction.
+The GitHub repository publishes the analytical source materials in Markdown, CSV, HTML, Mermaid and Python formats. The six-sheet public-safe profiling workbook is provided as six CSV exports for direct inspection; The separately prepared formatted PDF reports, full Excel workbooks and PowerPoint presentation are included in the R5 source-safe handover ZIP; those formatted binary files are **not** included in the Revision 4.2 public source bundle or attached as GitHub release assets at this time. The original row-level Task 01 workbook is intentionally excluded from public hosting because it contains identifiers. Use only the authorised assignment copy for local reproduction.
 
 All Task 01 values are simulated/fictional. Proposed events, pipelines, dashboard designs and controls are specifications, not proof of production implementation. Final acceptance remains with VELOOP.
