@@ -1,12 +1,12 @@
 # VELOOP Rewards — Task 01 Data Analytics
 
 **Assignment:** Product Analytics, Data Readiness & Data Management Blueprint  
-**Review status:** Revision 4 prepared for re-review. The preliminary evaluation was **65% and not approved**; VELOOP acceptance remains pending.  
+**Review status:** Final review build R5 prepared for reassessment after package QA corrections. The initial evaluation was **65% and not approved**; VELOOP acceptance remains pending.  
 **Public showcase:** https://stupid-boy-dot.github.io/VELOOP-Rewards-Data-Analytics/
 
 ## Start here — reviewer navigation
 
-**[Reviewer Access Guide — all 21 deliverables](docs/REVIEWER_ACCESS_GUIDE.md)** · **[Download the public source bundle](https://github.com/stupid-boy-dot/VELOOP-Rewards-Data-Analytics/releases/download/task01-review-v2/VELOOP_Task01_Public_Source_Bundle_Revision4_2.zip)** · [Rendered ER diagram](docs/LOGICAL_DATA_MODEL.md)
+**[Reviewer Access Guide — all 21 deliverables](docs/REVIEWER_ACCESS_GUIDE.md)** · **[R5 final QA review](docs/FINAL_QA_REVIEW.md)** · **[Download the public source bundle](https://github.com/stupid-boy-dot/VELOOP-Rewards-Data-Analytics/releases/download/task01-review-v2/VELOOP_Task01_Public_Source_Bundle_Revision4_2.zip)** · [Rendered ER diagram](docs/LOGICAL_DATA_MODEL.md)
 
 
 | Review need | Direct artifact |
@@ -61,6 +61,10 @@
 | Gap assessment | [Gap assessment CSV](deliverables/gap-assessment.csv) |
 | Implementation backlog | [Implementation backlog CSV](deliverables/implementation-backlog.csv) |
 
+## R5 final package review
+
+The separate R5 handover ZIP was checked and corrected to **93 files**. Its final QA confirms 93 unique file paths, a passing ZIP integrity test, 91 ordinary files in the editable package manifest and 92 entries in the SHA-256 inventory. The R5 correction addendum and dedicated data-quality audit report are included in that ZIP. The existing GitHub release asset remains the earlier 67-file source-format bundle (Revision 4.2); it is not the complete R5 PDF/XLSX/PPTX handover archive. The formatted R5 archive will be linked from the reviewer guide and site after the shared Drive location is provided.
+
 ## What is included
 
 The project covers the assignment's 21 deliverables: executive summary; product data audit; data coverage; user/account, earning/reward, wallet/withdrawal and referral/engagement specifications; event tracking; data dictionary; logical data model; KPI catalogue; simulated profiling; data quality; dashboard blueprint; developer handoff; pipeline; privacy/governance; readiness; assumptions; backlog; and consolidated report.
@@ -84,4 +88,4 @@ The master blueprint contains 28 worksheets, including a dedicated 39-row Dashbo
 
 ## Repository status
 
-See the [21-deliverable reviewer access guide](docs/REVIEWER_ACCESS_GUIDE.md), [current progress](docs/CURRENT_PROGRESS.md), [publication inventory](docs/PUBLICATION_INVENTORY.md), [package QA report](docs/PACKAGE_QA_REPORT.md), and [data integrity policy](docs/DATA_INTEGRITY_AND_EVIDENCE.md).
+See the [21-deliverable reviewer access guide](docs/REVIEWER_ACCESS_GUIDE.md), [R5 final QA review](docs/FINAL_QA_REVIEW.md), [current progress](docs/CURRENT_PROGRESS.md), [publication inventory](docs/PUBLICATION_INVENTORY.md), [package QA report](docs/PACKAGE_QA_REPORT.md), and [data integrity policy](docs/DATA_INTEGRITY_AND_EVIDENCE.md).
