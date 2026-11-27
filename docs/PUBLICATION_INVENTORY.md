@@ -1,8 +1,8 @@
 # Publication Inventory — 21 Final Deliverables
 
-This page maps each required deliverable to files that are directly accessible in the public GitHub repository. It distinguishes the public source representation from the formatted PDF/XLSX/PPTX handover files, which are not currently attached to the GitHub release.
+This page maps each required deliverable to files that are directly accessible in the public GitHub repository. The formatted R5 handover ZIP is a separate 93-file package; its public Drive folder link will be added once shared. It distinguishes the public source representation from the formatted PDF/XLSX/PPTX handover files, which are not currently attached to the GitHub release.
 
-For the reviewer-ready route, use the [Reviewer Access Guide](REVIEWER_ACCESS_GUIDE.md). A downloadable 52-file [public source bundle](https://github.com/stupid-boy-dot/VELOOP-Rewards-Data-Analytics/releases/download/task01-review-v2/VELOOP_Task01_Public_Source_Bundle_Revision4_2.zip) is attached to the release.
+For the reviewer-ready route, use the [Reviewer Access Guide](REVIEWER_ACCESS_GUIDE.md). A downloadable 67-file [public source bundle](https://github.com/stupid-boy-dot/VELOOP-Rewards-Data-Analytics/releases/download/task01-review-v2/VELOOP_Task01_Public_Source_Bundle_Revision4_2.zip) is attached to the release.
 
 | # | Required deliverable | Direct public evidence |
 |---:|---|---|
@@ -27,6 +27,10 @@ For the reviewer-ready route, use the [Reviewer Access Guide](REVIEWER_ACCESS_GU
 | 19 | Assumption and Verification Register | [Assumption register](../deliverables/assumption-register.csv) · [Source verification register](../deliverables/source-verification-register.csv) |
 | 20 | Prioritised Implementation Backlog | [Implementation backlog](../deliverables/implementation-backlog.csv) |
 | 21 | Final Consolidated Report | [Final consolidated report](../deliverables/final-consolidated-report.md) |
+
+## R5 final QA
+
+The final R5 ZIP was verified with 93 files, no duplicate file paths, zero missing manifest paths and 92 matching SHA-256 entries. See [Final QA Review](FINAL_QA_REVIEW.md) and [Package QA Report](PACKAGE_QA_REPORT.md) for the scope and publication boundary.
 
 ## Format boundary
 
