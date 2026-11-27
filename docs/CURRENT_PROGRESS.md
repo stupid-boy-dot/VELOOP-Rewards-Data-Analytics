@@ -1,24 +1,38 @@
-# Current Progress — Task 01 Revision 4
+# Current Progress — Final Review Build R5
 
-**Status:** Revision 4 prepared for a fresh review. **Initial evaluation:** 65%; **approval:** not approved. **Last checked:** 15 November 2026.
+**Status:** R5 package-level QA corrections complete; prepared for VELOOP reassessment. **Initial evaluation:** 65%; **approval:** not approved. **Last checked:** 27 November 2026.
 
-## Corrections completed
+## R5 corrections completed
 
-- Added official VELOOP homepage, Help Center, withdrawal, Level System, Disclaimer and Privacy Policy evidence to the source register. Public documentation is not treated as implementation evidence.
-- Added a 16-area product/source crosswalk with explicit publication status and implementation status. Future Features previews are not treated as current-state capabilities.
-- Reconciled dashboard detail: 39 visual-level specifications now exist as a row-level CSV and a dedicated Master Blueprint worksheet; the 10-row Dashboard Blueprint tab is a high-level summary.
-- Reconciled dictionary detail: the 84-field project dictionary includes all 27 observed Task 01 source fields, including platform and country, plus proposed fields. The original source workbook's Data_Dictionary sheet has 25 documented entries; the two-field documentation gap remains open for owner validation.
-- Updated the 21-item requirements tracker with exact deliverable paths in the public-safe archive.
-- Corrected the Read Me First statement: the original row-level source workbook is excluded from the public-safe archive because it contains identifiers.
-- Master Blueprint is version v05 with 28 worksheets, including Public Product Evidence and Dashboard Visual Specifications.
+- Reconciled the 21-item Project Requirements Tracker against exact archive file paths and workbook tabs; corrected the shifted Final Implementation Backlog row.
+- Updated the Assignment Compliance Matrix to remove stale companion-package names and use current deliverable references.
+- Added a dedicated Data Quality Audit Report limited to the supplied Task 01 clean user sheet and messy QA fixture.
+- Added a Final QA Correction Addendum that supersedes obsolete work-in-progress filename references in Section 10 and the version note of the older consolidated report.
+- Refreshed the Read Me First guide and handover slide deck for Final Review Build R5.
+- Rebuilt the manifest and SHA-256 inventory and revalidated the final archive: 93 files, 93 unique file paths, 91 ordinary manifest rows, 92 SHA-256 entries, zero checksum mismatches and passing ZIP integrity test.
+
+## Evidence inventory
+
+- Master Analytics Implementation Blueprint: 28 worksheets.
+- 42 KPI definitions, 35 proposed event definitions, 84 data dictionary fields.
+- Seven dashboard wireframes and 39 visual-level specifications.
+- Clean user snapshot: 1,000 rows × 27 fields. Messy QA fixture: 1,008 rows × 28 fields, excluded from KPI denominators.
+- The project maintains explicit boundaries between observed simulated data, derived calculations, proposed instrumentation and items to be verified.
+
+## Publication boundary
+
+- The GitHub repository and Pages site expose the Markdown, CSV, HTML, Mermaid and Python evidence, with direct navigation to the 21 deliverables.
+- The existing GitHub release contains the earlier 67-file Revision 4.2 source-format bundle. It is **not** the complete R5 PDF/XLSX/PPTX handover archive.
+- The final R5 formatted archive contains 93 files and is ready as a separate handover ZIP. Its public Drive folder link is still required before the site can link directly to the formatted PDFs, Excel workbooks and presentation.
+- The original row-level Task 01 source workbook and assignment brief remain outside public hosting. The source workbook contains identifier-style fields and must remain on the authorised private submission channel.
 
 ## Remaining gates
 
 - VELOOP reviewer must re-evaluate and confirm acceptance or request changes.
-- Product, Engineering, Finance, Operations and Privacy owners must approve feature status, event contracts, unit conversion, ledger rules, referral qualification, withdrawal states, retention and privacy controls before implementation.
-- Wireframes remain design specifications until source tables, event telemetry, reconciled metrics and access controls exist.
-- A 67-file public source bundle (Markdown, CSV, HTML, Mermaid and Python) is attached to the GitHub release. README, Reviewer Access Guide and the live showcase link directly to the 21 deliverables and the latest bundle. Six public-safe profiling CSVs are directly accessible in the repository. The formatted PDF/full XLSX/PPTX handover binaries remain in the separate source-safe ZIP and are not attached to the release.
+- Product, Engineering, Finance, Operations and Privacy owners must approve event contracts, unit conversion, ledger rules, referral qualification, withdrawal states, retention and privacy controls before implementation.
+- Cross-domain profiling and joins remain unavailable without task activity, rewards, wallet, withdrawals, referral relationship and feature-event source tables.
+- Wireframes, events, pipelines, models and governance controls remain proposed designs, not proof of production implementation.
 
-## Integrity boundary
+## Acceptance status
 
-Task 01 values are simulated/fictional. Official public pages substantiate published descriptions only, not current feature availability, backend implementation, event coverage or operational performance. Final acceptance remains with VELOOP.
+The initial 65% non-approval remains the official previous outcome. R5 corrects package-level traceability and documentation issues; it does not guarantee a passing score, VELOOP acceptance or production readiness.
